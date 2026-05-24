@@ -1,0 +1,4 @@
+# requirements.txt - Versi terbaru yang kompatibel
+customtkinter==5.2.0
+Pillow>=10.4.0
+bcrypt==4.0.1
